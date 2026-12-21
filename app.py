@@ -7,7 +7,7 @@ app=Flask(__name__)
 @app.route("/")
 def home():
   version=os.getenv("APP_VERSION","v1.0")
-  return f"<h1>Hello Students! Running Container Build:{version}</h1>
+  return f"<h1>Hello Students! Running Container Build:{version}</h1>"
 
 #step 3:app.run
 if __name__="__main__":
